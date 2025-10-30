@@ -5,8 +5,8 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Main from "./Main/Main";
 import Home from "./components/Home/Home";
 import Login from "./components/Login/Login";
-import About from "./components/About/About";
 import Register from "./components/Register/Register";
+import SiginUp from "./components/SiginUp/SiginUp";
 
 const router = createBrowserRouter([
   {
@@ -26,8 +26,8 @@ const router = createBrowserRouter([
         element: <Register></Register>
       },
       {
-        path: 'about',
-        element: <About></About>
+        path: 'sign',
+        element: <SiginUp></SiginUp>
       }
     ]
   },

@@ -6,7 +6,7 @@ const Header = () => {
       <NavLink to="/">Home</NavLink>
       <NavLink to="login">login</NavLink>
       <NavLink to="register">Register</NavLink>
-      <NavLink to="about">About</NavLink>
+      <NavLink to="sign">Sign Up</NavLink>
     </>
   );
   return (
